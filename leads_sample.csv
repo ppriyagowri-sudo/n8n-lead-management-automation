@@ -1,0 +1,11 @@
+lead_id,name,email,company,raw_notes,source
+L001,Alex Morgan,alex.morgan@acme-example.com,Acme Example,Interested in a bulk order and requested a quote by Friday.,web
+L002,Jamie Lee,jamie.lee@globex-example.com,Globex Example,Urgent: wants to close this quarter and asked for pricing.,referral
+L003,Taylor Reed,invalid-email,Verma Traders,Asked for a callback sometime next week.,web
+L004,Casey Patel,casey.patel@lumen-example.com,Lumen Example,General inquiry about product features.,web
+L005,Jordan Kim,jordan.kim@acme-example.com,Acme Example,Following up on the quote; would like to discuss next steps.,event
+L006,Riley Shah,riley.shah@example.net,Zenith Example,Just browsing for now; no immediate requirement.,web
+L007,Morgan Diaz,morgan.diaz@nova-example.com,Nova Example,"Interested in learning more, but timeline is next year.",referral
+L008,Avery Chen,avery.chen@orbit-example.com,Orbit Example,Please send a product brochure when available.,web
+L009,Quinn Brown,quinn.brown@mesh-example.com,Mesh Example,Requested a product demo next week.,event
+L010,Sam Rivera,sam.rivera@invalid,Rivera Example,Email address needs verification; asked for pricing.,web
