@@ -3,6 +3,12 @@
 ## Overview
 An n8n workflow that reads lead records from a CSV file, validates email addresses, identifies email domains, uses an LLM to classify lead priority, creates a short summary, and appends the processed records to Google Sheets.
 
+
+## Workflow Screenshot
+
+![n8n Lead Management Automation](workflow_screenshot.png)
+
+
 ## Workflow steps
 1. Manually trigger the workflow.
 2. Read lead data from a CSV file.
@@ -42,3 +48,4 @@ Use synthetic or anonymized sample leads only. Do not commit API keys, OAuth tok
 
 ## Limitations
 The workflow depends on locally accessible CSV input, a configured Groq credential/model, and a configured Google Sheets connection. The exported workflow does not include those credentials.
+
