@@ -6,7 +6,8 @@ An n8n workflow that reads lead records from a CSV file, validates email address
 
 ## Workflow Screenshot
 
-![n8n Lead Management Automation](workflow_screenshot.png)
+![n8n Lead Management Automation](<img width="1583" height="550" alt="AI-Powered Lead Management Automation" src="https://github.com/user-attachments/assets/f1b43ac8-a445-4e91-9dbf-27b5dec972d1" />)
+
 
 
 ## Workflow steps
